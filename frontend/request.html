@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLink | Request Blood</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="main-header">
+        <h2 class="logo">❤️ LifeLink</h2>
+
+        <nav>
+            <a href="index.html">⌂ Home</a>
+            <a href="register.html">♟ Register</a>
+            <a href="donors.html">⌕ Find Donors</a>
+            <a href="request.html" class="active">🩸 Request Blood</a>
+            <a href="admin.html">✦ Admin</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="request-hero">
+        <div>
+            <p class="section-tag">HOPE STARTS HERE</p>
+
+            <h1>Need Blood?<br>
+                <span>We're Here to Help.</span>
+            </h1>
+
+            <p>
+                Submit your blood requirement details.
+                LifeLink helps connect people with registered
+                voluntary blood donors.
+            </p>
+        </div>
+
+        <div class="request-hero-icon">
+            ❤️
+            <span>Every Life Matters</span>
+        </div>
+    </section>
+
+    <!-- REQUEST FORM -->
+    <section class="request-section">
+
+        <div class="request-card">
+
+            <div class="request-heading">
+                <div class="request-icon">🩸</div>
+
+                <h2>Blood Request Form</h2>
+
+                <p>Please provide accurate patient and hospital details.</p>
+            </div>
+
+            <form id="requestForm">
+
+                <label for="patientName">Patient Name</label>
+                <input
+                    type="text"
+                    id="patientName"
+                    placeholder="Enter patient name"
+                    required
+                >
+
+                <label for="requiredGroup">Blood Group Required</label>
+                <select id="requiredGroup" required>
+                    <option value="">Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                </select>
+
+                <label for="hospital">Hospital Name</label>
+                <input
+                    type="text"
+                    id="hospital"
+                    placeholder="Enter hospital name"
+                    required
+                >
+
+                <label for="requestCity">City</label>
+                <input
+                    type="text"
+                    id="requestCity"
+                    placeholder="Enter city"
+                    required
+                >
+
+                <label for="requestPhone">Contact Number</label>
+                <input
+                    type="tel"
+                    id="requestPhone"
+                    placeholder="Enter contact number"
+                    required
+                >
+
+                <label for="details">Additional Information</label>
+                <textarea
+                    id="details"
+                    placeholder="Enter additional details"
+                ></textarea>
+
+                <button type="submit" class="request-submit">
+                    Submit Blood Request ❤️
+                </button>
+
+            </form>
+
+            <p id="requestMessage"></p>
+
+        </div>
+
+        <!-- SAFETY NOTE -->
+        <div class="request-safety">
+            <span>🏥</span>
+            <div>
+                <h3>Important Health Notice</h3>
+                <p>
+                    For urgent blood requirements, contact a hospital
+                    or licensed blood bank directly. Donor availability
+                    and compatibility must be medically confirmed.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="premium-footer">
+        <h2>❤️ LifeLink</h2>
+        <p>Be a donor. Be a lifesaver.</p>
+        <p>© 2026 LifeLink | Blood Donation Portal</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLink | Find Blood Donors</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="main-header">
+        <h2 class="logo">❤️ LifeLink</h2>
+
+        <nav>
+            <a href="index.html">⌂ Home</a>
+            <a href="register.html">♟ Register</a>
+            <a href="donors.html" class="active">⌕ Find Donors</a>
+            <a href="request.html">🩸 Request Blood</a>
+            <a href="admin.html">✦ Admin</a>
+        </nav>
+    </header>
+
+    <!-- DONOR HERO -->
+    <section class="donor-hero">
+        <div>
+            <p class="section-tag">FIND A HERO TODAY</p>
+            <h1>Find Blood Donors.<br>
+                <span>Save Precious Lives.</span>
+            </h1>
+            <p>
+                Every donor is a hope for someone.
+                Search our registered donor records by blood
+                group and city.
+            </p>
+        </div>
+        <div class="donor-hero-icon">🩸</div>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section class="donor-search-section">
+
+        <div class="donor-search-card">
+
+            <div class="search-heading">
+                <div class="search-icon">🔍</div>
+                <h2>Search Blood Donors</h2>
+                <p>Enter your requirements to find registered donors.</p>
+            </div>
+
+            <form id="searchForm">
+
+                <label for="searchGroup">Select Blood Group</label>
+
+                <select id="searchGroup" required>
+                    <option value="">Choose Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                </select>
+
+                <label for="searchCity">Enter City</label>
+
+                <input
+                    type="text"
+                    id="searchCity"
+                    placeholder="Example: Mangalore"
+                    required
+                >
+
+                <button type="submit" class="donor-search-btn">
+                    🔍 Search Donors
+                </button>
+
+            </form>
+
+            <div id="donorResults" class="donor-results">
+                <p>🩸 Your donor search results will appear here.</p>
+            </div>
+
+        </div>
+
+        <div class="donor-safety-note">
+            <span>❤️</span>
+            <div>
+                <h3>Your Safety Matters</h3>
+                <p>
+                    Donor availability and medical eligibility must
+                    be confirmed through a hospital or licensed blood bank.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="premium-footer">
+        <h2>❤️ LifeLink</h2>
+        <p>Be a donor. Be a lifesaver.</p>
+        <p>© 2026 LifeLink | Blood Donation Portal</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

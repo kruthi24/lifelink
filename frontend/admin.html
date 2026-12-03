@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLink | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="main-header">
+        <h2 class="logo">❤️ LifeLink</h2>
+
+        <nav>
+            <a href="index.html">⌂ Home</a>
+            <a href="register.html">♟ Register</a>
+            <a href="donors.html">⌕ Find Donors</a>
+            <a href="request.html">🩸 Request Blood</a>
+            <a href="admin.html" class="active">✦ Admin</a>
+        </nav>
+    </header>
+
+    <!-- DASHBOARD HEADER -->
+    <section class="admin-hero">
+        <div>
+            <p class="section-tag">LIFELINK MANAGEMENT</p>
+            <h1>Admin Dashboard</h1>
+            <p>Manage donor registrations and blood requests.</p>
+        </div>
+
+        <div class="admin-hero-icon">📊</div>
+    </section>
+
+    <!-- DASHBOARD CONTENT -->
+    <main class="admin-dashboard">
+
+        <div class="admin-welcome">
+            <h2>Welcome, Administrator! 👋</h2>
+            <p>Manage your LifeLink blood donation portal from here.</p>
+        </div>
+
+        <!-- MANAGEMENT CARDS -->
+        <section class="admin-cards">
+
+            <div class="admin-card">
+                <div class="admin-card-icon">🩸</div>
+                <h3>Donor Records</h3>
+                <p>View all registered voluntary blood donors.</p>
+
+                <button type="button" onclick="showDonors()">
+                    View Donors →
+                </button>
+            </div>
+
+            <div class="admin-card">
+                <div class="admin-card-icon">❤️</div>
+                <h3>Blood Requests</h3>
+                <p>View all submitted blood requirement requests.</p>
+
+                <button type="button" onclick="showRequests()">
+                    View Requests →
+                </button>
+            </div>
+
+        </section>
+
+        <!-- RECORDS -->
+        <section class="admin-records">
+
+            <div class="records-heading">
+                <h2>Management Records</h2>
+                <p>Select a section above to view its records.</p>
+            </div>
+
+            <div id="adminResults">
+                <div class="admin-empty">
+                    <div>📋</div>
+                    <h3>No Records Selected</h3>
+                    <p>Choose View Donors or View Requests to display records.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="premium-footer">
+        <h2>❤️ LifeLink</h2>
+        <p>Be a donor. Be a lifesaver.</p>
+        <p>© 2026 LifeLink | Blood Donation Portal</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
